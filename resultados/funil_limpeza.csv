@@ -1,0 +1,9 @@
+etapa,registros,removidos,pct_restante
+registros brutos,122143,0,100.0
+so AIH principal (IDENT = 1),121572,571,99.53
+sem N_AIH duplicado,121572,0,99.53
+CNES preenchido (7 digitos),121572,0,99.53
+PROC_REA valido (10 digitos),121572,0,99.53
+DIAS_PERM numerico e >= 0,121572,0,99.53
+VAL_TOT numerico e > 0,120643,929,98.77
+"MORTE em {0, 1}",120643,0,98.77

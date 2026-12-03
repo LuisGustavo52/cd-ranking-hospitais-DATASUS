@@ -1,0 +1,7 @@
+K,metodo,cobertura_aih_pct,cobertura_valor_pct,excesso_valor_capturado_pct,excesso_dias_capturado_pct,excesso_obitos_capturado_pct,jaccard_heuristica_x_baseline
+10,heuristica,7.57,11.15,14.32,17.59,18.37,
+10,baseline_volume,18.19,25.27,34.12,37.14,4.84,0.0
+20,heuristica,13.24,18.79,25.49,27.49,28.97,
+20,baseline_volume,29.54,42.5,55.23,51.85,12.49,0.143
+50,heuristica,24.28,33.21,43.41,39.93,54.28,
+50,baseline_volume,49.0,62.49,67.12,70.08,34.1,0.176

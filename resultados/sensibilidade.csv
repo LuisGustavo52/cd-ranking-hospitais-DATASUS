@@ -1,0 +1,8 @@
+cenario,hospitais_no_ranking,jaccard_top20_vs_padrao,spearman_vs_padrao
+pesos iguais (padrao),382,1.0,1.0
+foco financeiro 2:1:1,382,0.905,0.979
+foco permanencia 1:2:1,382,0.739,0.977
+foco obitos 1:1:2,382,0.818,0.966
+sem obitos 1:1:0,382,0.379,0.926
+min 50 AIHs,335,1.0,0.999
+min 100 AIHs,255,0.818,0.994

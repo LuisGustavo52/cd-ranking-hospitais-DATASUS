@@ -1,0 +1,2 @@
+pysus>=2.11.7,<3
+matplotlib
