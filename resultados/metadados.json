@@ -1,0 +1,32 @@
+{
+  "gerado_em": "2026-12-09 20:49",
+  "fonte": "SIH/SUS - AIH reduzida (grupo RD), DATASUS, via PySUS",
+  "registros_brutos": 122143,
+  "aihs_analisadas": 120643,
+  "hospitais": 474,
+  "params": {
+    "min_aih_hospital": 30,
+    "min_aih_referencia": 30,
+    "winsor_pct": 0.99,
+    "pesos": {
+      "valor": 0.3333333333333333,
+      "dias": 0.3333333333333333,
+      "obitos": 0.3333333333333333
+    },
+    "ks": [
+      10,
+      20,
+      50
+    ],
+    "corrigir_vies_p99": true,
+    "alfa_obitos": 0.05,
+    "min_obitos_esperados": 5,
+    "bootstrap_reps": 200,
+    "seed": 42
+  },
+  "uf": "MG",
+  "ano": 2024,
+  "meses": [
+    1
+  ]
+}

@@ -1,0 +1,12 @@
+verificacao,valor,ok,como_ler
+saldo do excesso de valor no estado (% do esperado),0.762,True,"perto de 0: o esperado e uma media, entao o excesso total do estado deve se anular"
+saldo do excesso de dias no estado (% do esperado),0.526,True,"perto de 0: o esperado e uma media, entao o excesso total do estado deve se anular"
+saldo do excesso de obitos no estado (% do esperado),0.096,True,"perto de 0: o esperado e uma media, entao o excesso total do estado deve se anular"
+AIHs com esperado no nivel procedimento (%),95.06,True,abaixo de 90%: juntar mais meses
+AIHs em procedimento dominado por 1 hospital (>= 50%) (%),0.97,True,alto: ver o cenario 'referencia sem o proprio hospital' na sensibilidade
+AIHs em hospitais do ranking (%),98.77,True,
+hospitais no ranking,382.0,True,
+score sem valores vazios,0.0,True,
+top-20 puxados por obitos com < 5 obitos esperados,0.0,True,esses hospitais podem estar no topo por acaso
+top-20 com excesso de obitos significativo (p < 0.05),15.0,True,informativo
+top-20 que ficam no top-20 em >= 50% do bootstrap,17.0,True,"baixo: ranking instavel, juntar mais meses"

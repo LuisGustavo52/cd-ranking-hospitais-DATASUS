@@ -1,0 +1,114 @@
+coluna,bloco,descricao
+UF_ZI,Identificacao,Municipio gestor da AIH (IBGE 6 dig.). 'UF0000' = gestao estadual (310000 = SES-MG)
+ANO_CMPT,Identificacao,"Ano de competencia (mes em que a AIH foi processada/paga), NAO e o ano da internacao"
+MES_CMPT,Identificacao,Mes de competencia
+ESPEC,Estabelecimento,"Especialidade do leito: 01 cirurgico, 02 obstetrico, 03 clinico, 04 cronicos, 05 psiquiatria, 06 tisiologia, 07 pediatrico, 08 reabilitacao, 09+ hospital-dia e outros"
+CGC_HOSP,Estabelecimento,CNPJ do hospital (vazio quando fatura pelo CNPJ da mantenedora)
+N_AIH,Identificacao,Numero da AIH (13 dig.: UF(2) + ano(2) + tipo(1) + sequencial(7) + DV(1)). Pode repetir entre competencias
+IDENT,Identificacao,"Tipo de AIH: 1 principal/normal, 3 continuacao, 5 longa permanencia"
+CEP,Paciente,CEP de residencia do paciente
+MUNIC_RES,Paciente,Municipio de residencia (IBGE 6 dig.)
+NASC,Paciente,Data de nascimento AAAAMMDD
+SEXO,Paciente,"1 masculino, 3 feminino (2 tambem = feminino em arquivos antigos; 0/9 ignorado)"
+UTI_MES_IN,UTI,"Dias de UTI no mes inicial (legado, normalmente 0)"
+UTI_MES_AN,UTI,"Dias de UTI no mes anterior a alta (legado, normalmente 0)"
+UTI_MES_AL,UTI,"Dias de UTI no mes da alta (legado, normalmente 0)"
+UTI_MES_TO,UTI,TOTAL de dias de UTI na internacao - use este
+MARCA_UTI,UTI,"Tipo de UTI: 00 nao usou, 74-76 adulto, 77-79 infantil, 80-82 neonatal, 83 queimados, 85-86 coronariana, 99 UTI doador (51/52 = UTI COVID)"
+UTI_INT_IN,UTI,Diarias de unidade intermediaria - mes inicial (legado)
+UTI_INT_AN,UTI,Diarias de unidade intermediaria - mes anterior (legado)
+UTI_INT_AL,UTI,Diarias de unidade intermediaria - mes da alta (legado)
+UTI_INT_TO,UTI,Total de diarias de unidade intermediaria
+DIAR_ACOM,Internacao,Quantidade de diarias de acompanhante
+QT_DIARIAS,Internacao,Quantidade de diarias cobradas
+PROC_SOLIC,Internacao,"Procedimento SOLICITADO (SIGTAP, 10 dig.)"
+PROC_REA,Internacao,"Procedimento REALIZADO (SIGTAP). 2 primeiros dig. = grupo: 02 diagnostico, 03 clinico, 04 cirurgico, 05 transplante; 4 primeiros = subgrupo (0411 = cirurgia obstetrica)"
+VAL_SH,Valores,Valor de servicos hospitalares (R$)
+VAL_SP,Valores,Valor de servicos profissionais (R$)
+VAL_SADT,Valores,"Valor de SADT (legado pre-2008, normalmente 0)"
+VAL_RN,Valores,Valor de recem-nascido (legado)
+VAL_ACOMP,Valores,Valor de acompanhante (legado)
+VAL_ORTP,Valores,Valor de ortese/protese (legado)
+VAL_SANGUE,Valores,Valor de sangue (legado)
+VAL_SADTSR,Valores,Valor de SADT sem remuneracao (legado)
+VAL_TRANSP,Valores,Valor de transplante (legado)
+VAL_OBSANG,Valores,Valor de analgesia obstetrica (legado)
+VAL_PED1AC,Valores,Valor de pediatria 1a consulta (legado)
+VAL_TOT,Valores,VALOR TOTAL pago pela AIH (R$)
+VAL_UTI,Valores,Parcela do valor referente a UTI (R$)
+US_TOT,Valores,Valor total em dolar
+DT_INTER,Internacao,Data de internacao AAAAMMDD
+DT_SAIDA,Internacao,Data de saida AAAAMMDD
+DIAG_PRINC,Diagnostico,"CID-10 principal, sem ponto (ex.: J189 = pneumonia nao especificada)"
+DIAG_SECUN,Diagnostico,CID secundario (legado; substituido por DIAGSEC1-9 desde 2015)
+COBRANCA,Desfecho,"Motivo de saida/permanencia: 1x alta (11 curado, 12 melhorado, 14 a pedido, 15 c/ retorno, 16 evasao, 18 outros), 2x permanencia, 3x transferencia, 41-43 obito (DO por medico/IML/SVO), 51 encerramento administrativo, 6x alta/obito de mae e RN"
+NATUREZA,Estabelecimento,"Natureza do hospital (tabela antiga, ate 2007; normalmente zerado)"
+NAT_JUR,Estabelecimento,"Natureza juridica (CONCLA): 1xxx administracao publica, 2xxx empresa, 3xxx sem fins lucrativos (filantropico)"
+GESTAO,Estabelecimento,Tipo de gestao do hospital (estadual / municipal)
+RUBRICA,Internacao,"Rubrica (legado, normalmente 0)"
+IND_VDRL,Obstetricia,"VDRL realizado no parto: 1 sim, 0 nao"
+MUNIC_MOV,Estabelecimento,Municipio do estabelecimento (IBGE 6 dig.)
+COD_IDADE,Paciente,"Unidade de IDADE: 2 dias, 3 meses, 4 anos, 5 = mais de 100 anos (IDADE = idade - 100)"
+IDADE,Paciente,"Idade, na unidade indicada por COD_IDADE"
+DIAS_PERM,Internacao,Dias de permanencia
+MORTE,Desfecho,"Obito durante a internacao: 1 sim, 0 nao"
+NACIONAL,Paciente,Nacionalidade (010 = brasileira)
+NUM_PROC,Internacao,Numero de procedimentos (legado)
+CAR_INT,Internacao,"Carater: 01 eletivo, 02 urgencia, 03 acid. local de trabalho, 04 acid. trajeto trabalho, 05 outros acid. de transito, 06 outras lesoes/envenenamentos"
+TOT_PT_SP,Internacao,Total de pontos de servicos profissionais (legado)
+CPF_AUT,Gestao,CPF do autorizador (mascarado)
+HOMONIMO,Paciente,Indicador de paciente homonimo
+NUM_FILHOS,Obstetricia,Numero de filhos (AIH de laqueadura/vasectomia)
+INSTRU,Paciente,"Grau de instrucao: 1 analfabeto, 2 fundamental, 3 medio, 4 superior, 0/9 ignorado (quase so em laqueadura/vasectomia)"
+CID_NOTIF,Diagnostico,CID de agravo de notificacao compulsoria
+CONTRACEP1,Obstetricia,Metodo contraceptivo principal (planejamento familiar)
+CONTRACEP2,Obstetricia,Metodo contraceptivo secundario
+GESTRISCO,Obstetricia,"Gestante de risco: 1 sim, 0 nao"
+INSC_PN,Obstetricia,Numero de inscricao no pre-natal (SISPRENATAL)
+SEQ_AIH5,Identificacao,Sequencial de AIH de longa permanencia (IDENT=5)
+CBOR,Paciente,Ocupacao do paciente (CBO) - acidente de trabalho
+CNAER,Paciente,CNAE da empresa - acidente de trabalho
+VINCPREV,Paciente,"Vinculo previdenciario: 1 autonomo, 2 desempregado, 3 aposentado, 4 nao segurado, 5 empregado, 6 empregador"
+GESTOR_COD,Gestao,Codigo do motivo de autorizacao da AIH pelo gestor
+GESTOR_TP,Gestao,"Tipo de gestor: E estadual, M municipal"
+GESTOR_CPF,Gestao,CPF do gestor (mascarado)
+GESTOR_DT,Gestao,Data da autorizacao pelo gestor AAAAMMDD
+CNES,Estabelecimento,Codigo CNES do hospital (7 dig.) - chave do estabelecimento
+CNPJ_MANT,Estabelecimento,CNPJ da mantenedora
+INFEHOSP,Diagnostico,Status de infeccao hospitalar (pouco preenchido)
+CID_ASSO,Diagnostico,CID de causa associada (ex.: causa externa V01-Y98)
+CID_MORTE,Desfecho,CID da causa do obito
+COMPLEX,Internacao,"Complexidade: 01 atencao basica, 02 media, 03 alta"
+FINANC,Internacao,"Financiamento: 01 PAB, 02 assist. farmaceutica, 04 FAEC, 05 incentivo MAC, 06 MAC, 07 vigilancia"
+FAEC_TP,Internacao,Subtipo de financiamento FAEC
+REGCT,Internacao,Regra contratual aplicada
+RACA_COR,Paciente,"01 branca, 02 preta, 03 parda, 04 amarela, 05 indigena, 99 sem informacao"
+ETNIA,Paciente,Etnia indigena (so quando RACA_COR = 05)
+SEQUENCIA,Identificacao,Sequencial da AIH na remessa
+REMESSA,Identificacao,Numero da remessa enviada ao DATASUS
+AUD_JUST,Gestao,Justificativa do auditor para CNS nao validado
+SIS_JUST,Gestao,Justificativa do estabelecimento para CNS nao validado
+VAL_SH_FED,Valores,Complemento federal de servicos hospitalares
+VAL_SP_FED,Valores,Complemento federal de servicos profissionais
+VAL_SH_GES,Valores,Complemento do gestor de servicos hospitalares
+VAL_SP_GES,Valores,Complemento do gestor de servicos profissionais
+VAL_UCI,UTI,Valor de Unidade de Cuidados Intermediarios
+MARCA_UCI,UTI,Tipo de UCI utilizada
+DIAGSEC1,Diagnostico,Diagnostico secundario 1 (CID-10)
+DIAGSEC2,Diagnostico,Diagnostico secundario 2 (CID-10)
+DIAGSEC3,Diagnostico,Diagnostico secundario 3 (CID-10)
+DIAGSEC4,Diagnostico,Diagnostico secundario 4 (CID-10)
+DIAGSEC5,Diagnostico,Diagnostico secundario 5 (CID-10)
+DIAGSEC6,Diagnostico,Diagnostico secundario 6 (CID-10)
+DIAGSEC7,Diagnostico,Diagnostico secundario 7 (CID-10)
+DIAGSEC8,Diagnostico,Diagnostico secundario 8 (CID-10)
+DIAGSEC9,Diagnostico,Diagnostico secundario 9 (CID-10)
+TPDISEC1,Diagnostico,"Tipo do DIAGSEC1: 1 pre-existente, 2 adquirido na internacao, 0 nao informado"
+TPDISEC2,Diagnostico,"Tipo do DIAGSEC2: 1 pre-existente, 2 adquirido na internacao, 0 nao informado"
+TPDISEC3,Diagnostico,"Tipo do DIAGSEC3: 1 pre-existente, 2 adquirido na internacao, 0 nao informado"
+TPDISEC4,Diagnostico,"Tipo do DIAGSEC4: 1 pre-existente, 2 adquirido na internacao, 0 nao informado"
+TPDISEC5,Diagnostico,"Tipo do DIAGSEC5: 1 pre-existente, 2 adquirido na internacao, 0 nao informado"
+TPDISEC6,Diagnostico,"Tipo do DIAGSEC6: 1 pre-existente, 2 adquirido na internacao, 0 nao informado"
+TPDISEC7,Diagnostico,"Tipo do DIAGSEC7: 1 pre-existente, 2 adquirido na internacao, 0 nao informado"
+TPDISEC8,Diagnostico,"Tipo do DIAGSEC8: 1 pre-existente, 2 adquirido na internacao, 0 nao informado"
+TPDISEC9,Diagnostico,"Tipo do DIAGSEC9: 1 pre-existente, 2 adquirido na internacao, 0 nao informado"
